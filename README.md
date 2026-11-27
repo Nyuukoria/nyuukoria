@@ -1,16 +1,78 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Nyuukoria/nyuukoria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/banner.png" alt="Yuuki's banner" width="100%" />
 
-Here are some ideas to get you started:
+# Hii, I'm Yuuki ♡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### she/her · artist · tattoo artist · gamer · coder
+
+I make cozy things, chaotic things, and sometimes things that are somehow both.
+
+[My website](https://nyuukoria.tech) · [Twitch](https://twitch.tv/nyuukoria) · [TikTok](https://tiktok.com/@nyuukoria) · [Instagram](https://instagram.com/nyuukoria) · [YouTube](https://youtube.com/@nyuukoria)
+
+</div>
+
+---
+
+## 🌙 About me
+
+I'm **Yuuki**, also known as **Nyuukoria**. I'm 22 and spend a lot of my time creating, gaming, coding, drawing, and collecting far too many ideas for future projects.
+
+I like personal projects that feel a little different: cozy interfaces, dark fantasy, playful details, Minecraft experiments, and designs that actually feel like *me*.
+
+- 🎮 Usually playing **osu!**, Minecraft, or whatever currently has my attention
+- 🎨 Into drawing, tattoo art, photo editing, and stream graphics
+- 💻 Building websites, apps, Minecraft plugins, and Fabric mod experiments
+- ☕ Powered by coffee, music, cats, and questionable sleep schedules
+- ✦ Always interested in making something new, cute, strange, or atmospheric
+
+## 💫 Things I'm working on
+
+### CozyBond
+
+A relationship-focused website and Android app with shared tracking, mini-games, badges, and other cozy features.
+
+### Bettle
+
+A Minecraft Fabric horror mod with custom items, creatures, unsettling mechanics, and visual experiments.
+
+### Minecraft plugins
+
+GUI-based plugins with quests, rewards, daily systems, economies, and other server features.
+
+### My personal website
+
+A small home for my socials, projects, gallery, interests, and updates—built to feel more like a personal internet corner than a normal portfolio.
+
+## 🩷 This website
+
+Visit [nyuukoria.tech](https://nyuukoria.tech) for my socials, projects, art and updates.
+
+## 👀 Viewing and sharing
+
+This repository and website are shared for **viewing and personal reference only**. They are not open source and are not provided as a template.
+
+You may:
+
+- View the official website
+- Read the repository when access is provided
+- Share unmodified links to the official website or repository
+
+You may **not** copy, download, clone, fork, recreate, modify, redistribute, host, sell, market, advertise, or reuse the website, its code, its design, or any of its assets without my prior written permission.
+
+Sharing a link does not give anyone permission to reuse the project.
+
+## 📜 Rights
+
+**© 2026 Yuuki (Nyuukoria). All rights reserved.**
+
+The complete [view-only copyright notice](./LICENSE) applies to the source code, design, layout, text, branding, images, GIFs, audio, artwork, profile content, and every other part of this project.
+
+---
+
+<div align="center">
+
+Made with ♡ by Yuuki  
+<sub>and a suspicious amount of pink ✦</sub>
+
+</div>
