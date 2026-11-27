@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="Yuuki's banner" width="100%" />
+<img src="./banner.png" alt="Yuuki's banner" width="100%" />
 
 # Hii, I'm Yuuki ♡
 
